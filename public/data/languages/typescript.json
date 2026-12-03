@@ -6,7 +6,7 @@
   },
   "scope": "global",
   "metric": "starsPrimary",
-  "generatedAt": "2026-12-02T08:02:14.637Z",
+  "generatedAt": "2026-12-03T12:39:46.174Z",
   "isPartial": true,
   "methodology": "Primary metric: public non-fork repositories whose GitHub primary language matches the selected language.",
   "items": [
@@ -12223,7 +12223,7 @@
       "countryCode": "CN",
       "starsPrimary": 6366,
       "repoCountPrimary": 38,
-      "starsContains": 6951,
+      "starsContains": 6950,
       "repoCountContains": 42,
       "topRepos": [
         {
@@ -12236,14 +12236,14 @@
         {
           "name": "wechat-acp",
           "fullName": "formulahendry/wechat-acp",
-          "stars": 856,
+          "stars": 855,
           "url": "https://github.com/formulahendry/wechat-acp",
           "primaryLanguage": "TypeScript"
         },
         {
           "name": "acp-ui",
           "fullName": "formulahendry/acp-ui",
-          "stars": 521,
+          "stars": 520,
           "url": "https://github.com/formulahendry/acp-ui",
           "primaryLanguage": "Vue"
         },
@@ -12257,7 +12257,7 @@
         {
           "name": "vscode-acp",
           "fullName": "formulahendry/vscode-acp",
-          "stars": 417,
+          "stars": 418,
           "url": "https://github.com/formulahendry/vscode-acp",
           "primaryLanguage": "TypeScript"
         }
