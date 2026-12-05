@@ -6,7 +6,7 @@
   },
   "scope": "global",
   "metric": "starsPrimary",
-  "generatedAt": "2026-12-04T11:05:04.170Z",
+  "generatedAt": "2026-12-05T03:40:11.647Z",
   "isPartial": true,
   "methodology": "Primary metric: public non-fork repositories whose GitHub primary language matches the selected language.",
   "items": [
@@ -12221,9 +12221,9 @@
       "htmlUrl": "https://github.com/formulahendry",
       "location": "Shanghai, China",
       "countryCode": "CN",
-      "starsPrimary": 6365,
+      "starsPrimary": 6364,
       "repoCountPrimary": 38,
-      "starsContains": 6951,
+      "starsContains": 6950,
       "repoCountContains": 42,
       "topRepos": [
         {
@@ -12250,7 +12250,7 @@
         {
           "name": "mcp-server-spec-driven-development",
           "fullName": "formulahendry/mcp-server-spec-driven-development",
-          "stars": 440,
+          "stars": 439,
           "url": "https://github.com/formulahendry/mcp-server-spec-driven-development",
           "primaryLanguage": "TypeScript"
         },
