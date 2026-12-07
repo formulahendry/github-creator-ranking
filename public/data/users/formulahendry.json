@@ -5,7 +5,7 @@
   "htmlUrl": "https://github.com/formulahendry",
   "location": "Shanghai, China",
   "countryCode": "CN",
-  "generatedAt": "2026-12-06T18:45:19.366Z",
+  "generatedAt": "2026-12-07T03:33:44.777Z",
   "isPartial": true,
   "languages": [
     {
@@ -14,9 +14,9 @@
         "name": "TypeScript",
         "githubQuery": "TypeScript"
       },
-      "starsPrimary": 6366,
+      "starsPrimary": 6367,
       "repoCountPrimary": 38,
-      "starsContains": 6952,
+      "starsContains": 6953,
       "repoCountContains": 42,
       "globalRank": 367,
       "countryRank": 52,
@@ -52,7 +52,7 @@
         {
           "name": "vscode-acp",
           "fullName": "formulahendry/vscode-acp",
-          "stars": 419,
+          "stars": 420,
           "url": "https://github.com/formulahendry/vscode-acp",
           "primaryLanguage": "TypeScript"
         }
