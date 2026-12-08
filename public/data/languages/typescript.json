@@ -6,7 +6,7 @@
   },
   "scope": "global",
   "metric": "starsPrimary",
-  "generatedAt": "2026-12-07T23:51:39.105Z",
+  "generatedAt": "2026-12-08T21:57:46.688Z",
   "isPartial": true,
   "methodology": "Primary metric: public non-fork repositories whose GitHub primary language matches the selected language.",
   "items": [
@@ -12221,9 +12221,9 @@
       "htmlUrl": "https://github.com/formulahendry",
       "location": "Shanghai, China",
       "countryCode": "CN",
-      "starsPrimary": 6368,
+      "starsPrimary": 6372,
       "repoCountPrimary": 38,
-      "starsContains": 6955,
+      "starsContains": 6960,
       "repoCountContains": 42,
       "topRepos": [
         {
@@ -12243,7 +12243,7 @@
         {
           "name": "acp-ui",
           "fullName": "formulahendry/acp-ui",
-          "stars": 523,
+          "stars": 524,
           "url": "https://github.com/formulahendry/acp-ui",
           "primaryLanguage": "Vue"
         },
@@ -12257,7 +12257,7 @@
         {
           "name": "vscode-acp",
           "fullName": "formulahendry/vscode-acp",
-          "stars": 420,
+          "stars": 422,
           "url": "https://github.com/formulahendry/vscode-acp",
           "primaryLanguage": "TypeScript"
         }
