@@ -11,7 +11,7 @@
     "code": "CN"
   },
   "metric": "starsPrimary",
-  "generatedAt": "2026-12-18T01:31:23.325Z",
+  "generatedAt": "2026-12-18T16:20:20.558Z",
   "isPartial": true,
   "methodology": "Primary metric filtered to users whose public GitHub profile location normalizes to the selected region.",
   "items": [
@@ -1754,9 +1754,9 @@
       "htmlUrl": "https://github.com/formulahendry",
       "location": "Shanghai, China",
       "countryCode": "CN",
-      "starsPrimary": 6376,
+      "starsPrimary": 6377,
       "repoCountPrimary": 38,
-      "starsContains": 6969,
+      "starsContains": 6970,
       "repoCountContains": 42,
       "topRepos": [
         {
