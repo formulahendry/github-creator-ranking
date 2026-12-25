@@ -6,7 +6,7 @@
   },
   "scope": "global",
   "metric": "starsPrimary",
-  "generatedAt": "2026-12-25T02:37:57.815Z",
+  "generatedAt": "2026-12-25T17:15:21.849Z",
   "isPartial": true,
   "methodology": "Primary metric: public non-fork repositories whose GitHub primary language matches the selected language.",
   "items": [
@@ -12171,9 +12171,9 @@
       "htmlUrl": "https://github.com/formulahendry",
       "location": "Shanghai, China",
       "countryCode": "CN",
-      "starsPrimary": 6380,
+      "starsPrimary": 6381,
       "repoCountPrimary": 38,
-      "starsContains": 6980,
+      "starsContains": 6982,
       "repoCountContains": 42,
       "topRepos": [
         {
@@ -12186,14 +12186,14 @@
         {
           "name": "wechat-acp",
           "fullName": "formulahendry/wechat-acp",
-          "stars": 857,
+          "stars": 858,
           "url": "https://github.com/formulahendry/wechat-acp",
           "primaryLanguage": "TypeScript"
         },
         {
           "name": "acp-ui",
           "fullName": "formulahendry/acp-ui",
-          "stars": 534,
+          "stars": 535,
           "url": "https://github.com/formulahendry/acp-ui",
           "primaryLanguage": "Vue"
         },
