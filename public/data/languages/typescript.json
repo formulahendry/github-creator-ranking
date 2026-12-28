@@ -6,7 +6,7 @@
   },
   "scope": "global",
   "metric": "starsPrimary",
-  "generatedAt": "2026-12-27T16:59:18.477Z",
+  "generatedAt": "2026-12-28T02:12:34.934Z",
   "isPartial": true,
   "methodology": "Primary metric: public non-fork repositories whose GitHub primary language matches the selected language.",
   "items": [
@@ -12171,9 +12171,9 @@
       "htmlUrl": "https://github.com/formulahendry",
       "location": "Shanghai, China",
       "countryCode": "CN",
-      "starsPrimary": 6384,
+      "starsPrimary": 6385,
       "repoCountPrimary": 38,
-      "starsContains": 6985,
+      "starsContains": 6986,
       "repoCountContains": 42,
       "topRepos": [
         {
