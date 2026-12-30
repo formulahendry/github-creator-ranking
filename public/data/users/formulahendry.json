@@ -5,7 +5,7 @@
   "htmlUrl": "https://github.com/formulahendry",
   "location": "Shanghai, China",
   "countryCode": "CN",
-  "generatedAt": "2026-12-30T02:45:16.407Z",
+  "generatedAt": "2026-12-30T17:43:46.688Z",
   "isPartial": true,
   "languages": [
     {
@@ -16,7 +16,7 @@
       },
       "starsPrimary": 6386,
       "repoCountPrimary": 38,
-      "starsContains": 6989,
+      "starsContains": 6991,
       "repoCountContains": 42,
       "globalRank": 366,
       "countryRank": 52,
@@ -38,7 +38,7 @@
         {
           "name": "acp-ui",
           "fullName": "formulahendry/acp-ui",
-          "stars": 537,
+          "stars": 539,
           "url": "https://github.com/formulahendry/acp-ui",
           "primaryLanguage": "Vue"
         },
