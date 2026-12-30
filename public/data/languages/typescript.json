@@ -6,7 +6,7 @@
   },
   "scope": "global",
   "metric": "starsPrimary",
-  "generatedAt": "2026-12-29T18:07:04.124Z",
+  "generatedAt": "2026-12-30T02:45:16.407Z",
   "isPartial": true,
   "methodology": "Primary metric: public non-fork repositories whose GitHub primary language matches the selected language.",
   "items": [
@@ -12173,7 +12173,7 @@
       "countryCode": "CN",
       "starsPrimary": 6386,
       "repoCountPrimary": 38,
-      "starsContains": 6988,
+      "starsContains": 6989,
       "repoCountContains": 42,
       "topRepos": [
         {
@@ -12193,7 +12193,7 @@
         {
           "name": "acp-ui",
           "fullName": "formulahendry/acp-ui",
-          "stars": 536,
+          "stars": 537,
           "url": "https://github.com/formulahendry/acp-ui",
           "primaryLanguage": "Vue"
         },
