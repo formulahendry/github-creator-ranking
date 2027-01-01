@@ -5,7 +5,7 @@
   "htmlUrl": "https://github.com/formulahendry",
   "location": "Shanghai, China",
   "countryCode": "CN",
-  "generatedAt": "2027-01-01T02:48:43.781Z",
+  "generatedAt": "2027-01-01T18:17:30.205Z",
   "isPartial": true,
   "languages": [
     {
@@ -14,9 +14,9 @@
         "name": "TypeScript",
         "githubQuery": "TypeScript"
       },
-      "starsPrimary": 6386,
+      "starsPrimary": 6385,
       "repoCountPrimary": 38,
-      "starsContains": 6991,
+      "starsContains": 6990,
       "repoCountContains": 42,
       "globalRank": 366,
       "countryRank": 52,
@@ -31,7 +31,7 @@
         {
           "name": "wechat-acp",
           "fullName": "formulahendry/wechat-acp",
-          "stars": 859,
+          "stars": 858,
           "url": "https://github.com/formulahendry/wechat-acp",
           "primaryLanguage": "TypeScript"
         },
